@@ -6,5 +6,4 @@ import * as schema from "./schema";
 const pool = new Pool({
     connectionString: config.DATABASE_URL,
 });
-// export const db = drizzle({ client: pool });
 export const db = drizzle(pool, { schema });
